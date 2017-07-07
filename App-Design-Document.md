@@ -35,7 +35,7 @@ As a normal user, I want to be able to read articles and send interesting ones t
 ### Technical
 
 #### Screens
-Welcome/How to Screen, Log In Screen, Personal Information Screen, Home Screen (displaying groups), Create Group Screen, Communication/Article Sending Screen, File Organization Screen, Personal Archives Screen
+Welcome/How to Screen, Log In Screen, Personal Information Screen, Home Screen (displaying groups), Create Group Screen, Communication/Article Sending Screen, Tag Organization Screen, File Organization Screen, Personal Archives Screen
 
 #### External services
 1. Firebase (for users)
@@ -47,17 +47,21 @@ Welcome/How to Screen, Log In Screen, Personal Information Screen, Home Screen (
 #### Views, View Controllers, and other Classes
 
 4. Maybe these?
-https://rapidapi.com/user/twinword/package/Topic%20Tagging
+   - https://rapidapi.com/user/twinword/package/Topic%20Tagging
+   - https://rapidapi.com/user/drano/package/newsinapp.io
+   - https://rapidapi.com/package/Stream
+   - https://rapidapi.com/user/kynast/package/Newslookup.com%20Crawler%20Feeds
 
 * Views
 Group Cell (display groups the user is currently in), File Cell (display articles saved)
 
 * View Controllers
-WelcomeViewController, LogInViewController, PersonalInfoViewController, HomeViewController CreateGroupViewController, CommunicationViewController, FileOrgViewController, PersonalViewController
+WelcomeViewController, LogInViewController, PersonalInfoViewController, HomeViewController CreateGroupViewController, CommunicationViewController, TagOrgViewController, FileOrgViewController, PersonalViewController
 
 #### Data models
 1. User: stores user's groups, username, uid
 2. File: stores tags (like hashtags) and reference to article
+3. Group: stores an array of articles and users
 
 [Back to top ^](#)
 
@@ -68,26 +72,99 @@ WelcomeViewController, LogInViewController, PersonalInfoViewController, HomeView
 
 #### Week 1
 _planning your app_
-MONDAY
+   - MONDAY (LAYOUT)
+      - create prototype (2 hours)
+      - choose and download APIs (1.5 hours)
+      - create rough layout structure, label storyboards, view controllers, folders, etc. (3 hours)
 
-Creating layout structure, understanding the basics behind redirecting from websites, finding an efficient way to send articles, drawing out the view controllers
+   - TUESDAY (LOGIN + GROUP)
+      - Firebase User setup (4 hours)
+      - design and code Group model (2 hours)
+
+   - WEDNESDAY (GROUP FEATURES + COMMUNICATION)
+      - create Home View Controller (which will display groups (3 hours)
+      - design and code "Create New Group" and "Join New Group" for users (2 hours)
+
+   - THURSDAY (COMMUNICATION + FILES)
+      - work on Communication Screen (6 hours)
+
+   - FRIDAY (FILE FUNCTIONS)
+      - create File model (3 hour)
+      - finish designing organizational structure for group file organization to be used for File Organization Screen (2 hours)
 
 #### Week 2
 _finishing a usable build_
-Setting up a personal information storage and group creation functionalities
+   - MONDAY (TAG ORGANIZATION)
+      - figure out how to tag articles + finish Tag Organization Screen (6 hours)
+
+   - TUESDAY (FILE ORGANIZATION)
+      - File Organization Screen (6 hours)
+
+   - WEDNESDAY (GROUP FEATURES)
+      - add communication abilities in group chat if not done yet (4 hours)
+      - finish up File Organization Screen (1.5 hours)
+
+   - THURSDAY (USER + PERSONAL INFO)
+      - find out and implement highlight function for articles (3 hours)
+      - find out and implement the ability to thumbs up and down articles (3 hours)
+
+   - FRIDAY (USER + PERSONAL ARCHIVES)
+      - finish up anything left unfinished (probably will be a lot - 6 hours)
+
 
 #### Week 3
-Using APIs to create the group chat and highlighting article abilities
+   - MONDAY (MISCE)
+      - finish up anything left unfinished and any problems (probably will be a lot - 6 hours)
+
+   - TUESDAY (USER)
+      - create User model (3 hours)
+      - start on the design and code for Personal Information View Controller and Screen (3 hours)
+
+   - WEDNESDAY (PERSONAL INFO + SAVE FUNCTION)
+      - finish Personal Information View Controller and Screen (3 hours)
+      - create the ability to save articles (3 hours)
+
+   - THURSDAY (PERSONAL ARCHIVES)
+      - Personal Archives Screen and View Controller (6 hours)
+
+   - FRIDAY
+      - implement Search Function in Home, File Org, and Personal Archives (6 hours)
 
 #### Week 4
-Creating a database to save the articles in different tags, creating a personal archives database
+   - MONDAY
+      - re-scope project (which features are realistic?) (3 hours)
+      - start adding summary functionality to files (3 hours)
+
+   - TUESDAY
+      - finish adding summary function to files (2 hours)
+      - add more features to user profile? (4 hours)
+
+   - WEDNESDAY
+      - make everything look prettier (design-wise) (6 hours)
+
+   - THURSDAY
+      - review App Store guidelines (2 hours)
+      - check if app follows guidelines (1 hour)
+      - create Apple developer account (3 hours)
+
+   - FRIDAY
+      - finish app Icon (3 hours)
+      - finish app Description and Key Words (3 hours)
 
 #### Week 5
-_starting the polish_
-Make everything look good
+   - MONDAY (WILL NOT BE HERE)
 
-#### Week 6
-_submitting to the App Store_
-Check to see if the app is as planned to be
+   - TUESDAY
+      - take app screenshots (2 hours)
+      - finalize description, key words, etc. (2 hours)
+      - submit app (2 hours)
+
+   - WEDNESDAY
+      - submit app (6 hours)
+
+   - THURSDAY (LEAVING AT NOON)
+      - submit app (3 hours)
+
+   - FRIDAY (WILL NOT BE HERE)
 
 [Back to top ^](#)
