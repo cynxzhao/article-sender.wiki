@@ -35,21 +35,29 @@ As a normal user, I want to be able to read articles and send interesting ones t
 ### Technical
 
 #### Screens
-Welcome/How to Screen, Personal Information Screen, Create Group Screen, Communication/Article Sending Screen, File Organization Screen, Personal Archive Screen
+Welcome/How to Screen, Log In Screen, Personal Information Screen, Home Screen (displaying groups), Create Group Screen, Communication/Article Sending Screen, File Organization Screen, Personal Archives Screen
 
 #### External services
-NOT SURE YET: APIs for redirecting to other sites, saving URLs, storing articles, highlight documents, group chats, organizational structures, push notifications
+1. Firebase (for users)
+2. Connection to news sites (Guardian, BBC, etc.)
+   - https://rapidapi.com/package/Guardian
+   - https://rapidapi.com/user/api2ninja/package/API2.NINJA%20-%20News%20Aggregator%20and%20Weather%20Data
 
+3. Ability to highlight
 #### Views, View Controllers, and other Classes
+
+4. Maybe these?
+https://rapidapi.com/user/twinword/package/Topic%20Tagging
+
 * Views
-  Welcome, PersonalInfo, CreateGroup, Communication, FileOrg, Personal
+Group Cell (display groups the user is currently in), File Cell (display articles saved)
+
 * View Controllers
-  WelcomeViewController, PersonalInfoViewController, CreateGroupViewController, CommunicationViewController, FileOrgViewController, PersonalViewController
-* Other Classes
-  TO BE DETERMINED
+WelcomeViewController, LogInViewController, PersonalInfoViewController, HomeViewController CreateGroupViewController, CommunicationViewController, FileOrgViewController, PersonalViewController
 
 #### Data models
-TO BE DETERMINED
+1. User: stores user's groups, username, uid
+2. File: stores tags (like hashtags) and reference to article
 
 [Back to top ^](#)
 
@@ -59,7 +67,9 @@ TO BE DETERMINED
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 #### Week 1
-_planing your app_
+_planning your app_
+MONDAY
+
 Creating layout structure, understanding the basics behind redirecting from websites, finding an efficient way to send articles, drawing out the view controllers
 
 #### Week 2
