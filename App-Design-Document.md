@@ -81,14 +81,14 @@ _planning your app_
       - Firebase User setup (4 hours)
       - design and code Group model (2 hours)
 
-   - WEDNESDAY (GROUP FEATURES + COMMUNICATION)
+   - WEDNESDAY (GROUP FEATURES)
       - create Home View Controller (which will display groups (3 hours)
       - design and code "Create New Group" and "Join New Group" for users (2 hours)
 
-   - THURSDAY (COMMUNICATION + FILES)
+   - THURSDAY (COMMUNICATION)
       - work on Communication Screen (6 hours)
 
-   - FRIDAY (FILE FUNCTIONS)
+   - FRIDAY (FILE ORGANIZATION)
       - create File model (3 hour)
       - finish designing organizational structure for group file organization to be used for File Organization Screen (2 hours)
 
@@ -100,15 +100,15 @@ _finishing a usable build_
    - TUESDAY (FILE ORGANIZATION)
       - File Organization Screen (6 hours)
 
-   - WEDNESDAY (GROUP FEATURES)
+   - WEDNESDAY (COMMUNICATION + FILE)
       - add communication abilities in group chat if not done yet (4 hours)
       - finish up File Organization Screen (1.5 hours)
 
-   - THURSDAY (USER + PERSONAL INFO)
+   - THURSDAY (ARTICLE FEATURES)
       - find out and implement highlight function for articles (3 hours)
       - find out and implement the ability to thumbs up and down articles (3 hours)
 
-   - FRIDAY (USER + PERSONAL ARCHIVES)
+   - FRIDAY (MISCE)
       - finish up anything left unfinished (probably will be a lot - 6 hours)
 
 
@@ -127,39 +127,39 @@ _finishing a usable build_
    - THURSDAY (PERSONAL ARCHIVES)
       - Personal Archives Screen and View Controller (6 hours)
 
-   - FRIDAY
+   - FRIDAY (SEARCH)
       - implement Search Function in Home, File Org, and Personal Archives (6 hours)
 
 #### Week 4
-   - MONDAY
+   - MONDAY (SUMMARY)
       - re-scope project (which features are realistic?) (3 hours)
       - start adding summary functionality to files (3 hours)
 
-   - TUESDAY
+   - TUESDAY (SUMMARY + USER FEATURES)
       - finish adding summary function to files (2 hours)
       - add more features to user profile? (4 hours)
 
-   - WEDNESDAY
+   - WEDNESDAY (AESTHETICS)
       - make everything look prettier (design-wise) (6 hours)
 
-   - THURSDAY
+   - THURSDAY (APP DEVELOPER + GUIDELINES)
       - review App Store guidelines (2 hours)
       - check if app follows guidelines (1 hour)
       - create Apple developer account (3 hours)
 
-   - FRIDAY
+   - FRIDAY (APP DESCRIPTION)
       - finish app Icon (3 hours)
       - finish app Description and Key Words (3 hours)
 
 #### Week 5
    - MONDAY (WILL NOT BE HERE)
 
-   - TUESDAY
+   - TUESDAY (APP DESCRIPTION)
       - take app screenshots (2 hours)
       - finalize description, key words, etc. (2 hours)
       - submit app (2 hours)
 
-   - WEDNESDAY
+   - WEDNESDAY (SUBMIT)
       - submit app (6 hours)
 
    - THURSDAY (LEAVING AT NOON)
