@@ -42,7 +42,21 @@ As a normal user, I want to be able to:
 ### Technical
 
 #### Screens
-Welcome Screen, Log In Screen, Home Screen (displaying groups), Create Group Screen, Search Members Screen, Join Group Screen, Sent News Screen, Detailed News Screen, File Organization Screen, Personal Archives Screen, All News Screen, Detailed All News Screen, Send News Screen, Personal Info Screen, Edit Personal Info Screen
+   - Welcome Screen
+   - Log In Screen
+   - Home Screen (displaying groups)
+   - Create Group Screen
+   - Search Members Screen
+   - Join Group Screen
+   - Sent News Screen
+   - Detailed News Screen
+   - File Organization Screen
+   - Personal Archives Screen
+   - All News Screen
+   - Detailed All News Screen
+   - Send News Screen
+   - Personal Info Screen
+   - Edit Personal Info Screen
 
 #### External services
 1. Firebase (for users)
