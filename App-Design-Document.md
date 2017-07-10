@@ -75,45 +75,41 @@ UserService, FileService, GroupService
 
 #### Week 1
 _planning your app_
-   - MONDAY (LAYOUT)
+   - TUESDAY (LAYOUT)
       - create prototype (2 hours)
       - choose and download APIs (1.5 hours)
       - create rough layout structure, label storyboards, view controllers, folders, etc. (3 hours)
 
-   - TUESDAY (LOGIN + GROUP)
+   - WEDNESDAY (LOGIN + GROUP)
       - Firebase User setup (4 hours)
       - design and code Group model (2 hours)
 
-   - WEDNESDAY (GROUP FEATURES)
+   - THURSDAY (GROUP FEATURES)
       - create Home View Controller (which will display groups (3 hours)
       - design and code "Create New Group" and "Join New Group" for users (2 hours)
 
-   - THURSDAY (COMMUNICATION)
+   - FRIDAY (COMMUNICATION)
       - work on Communication Screen (6 hours)
-
-   - FRIDAY (FILE ORGANIZATION)
-      - create File model (3 hour)
-      - finish designing organizational structure for group file organization to be used for File Organization Screen (2 hours)
 
 #### Week 2
 _finishing a usable build_
-   - MONDAY (TAG ORGANIZATION)
+   - MONDAY (FILE ORGANIZATION)
+      - create File model (3 hour)
+      - finish designing organizational structure for group file organization to be used for File Organization Screen (2 hours)
+
+   - TUESDAY (TAG ORGANIZATION)
       - figure out how to tag articles + finish Tag Organization Screen (6 hours)
 
-   - TUESDAY (FILE ORGANIZATION)
+   - WEDNESDAY (FILE ORGANIZATION)
       - File Organization Screen (6 hours)
 
-   - WEDNESDAY (COMMUNICATION + FILE)
+   - THURSDAY (COMMUNICATION + FILE)
       - add communication abilities in group chat if not done yet (4 hours)
       - finish up File Organization Screen (1.5 hours)
 
-   - THURSDAY (ARTICLE FEATURES)
+   - FRIDAY (ARTICLE FEATURES)
       - find out and implement highlight function for articles (3 hours)
       - find out and implement the ability to thumbs up and down articles (3 hours)
-
-   - FRIDAY (MISCE)
-      - finish up anything left unfinished (probably will be a lot - 6 hours)
-
 
 #### Week 3
    - MONDAY (MISCE)
