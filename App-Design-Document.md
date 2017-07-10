@@ -44,19 +44,22 @@ Welcome/How to Screen, Log In Screen, Personal Information Screen, Home Screen (
    - https://rapidapi.com/user/api2ninja/package/API2.NINJA%20-%20News%20Aggregator%20and%20Weather%20Data
 
 3. Ability to highlight
-#### Views, View Controllers, and other Classes
-
 4. Maybe these?
    - https://rapidapi.com/user/twinword/package/Topic%20Tagging
    - https://rapidapi.com/user/drano/package/newsinapp.io
    - https://rapidapi.com/package/Stream
    - https://rapidapi.com/user/kynast/package/Newslookup.com%20Crawler%20Feeds
 
+#### Views, View Controllers, and other Classes
+
 * Views
 Group Cell (display groups the user is currently in), File Cell (display articles saved)
 
 * View Controllers
 WelcomeViewController, LogInViewController, PersonalInfoViewController, HomeViewController CreateGroupViewController, CommunicationViewController, TagOrgViewController, FileOrgViewController, PersonalViewController
+
+* Other Classes
+UserService, FileService, GroupService
 
 #### Data models
 1. User: stores user's groups, username, uid
