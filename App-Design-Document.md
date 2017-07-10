@@ -108,8 +108,8 @@ _finishing a usable build_
       - finish up File Organization Screen (1.5 hours)
 
    - FRIDAY (ARTICLE FEATURES)
-      - find out and implement highlight function for articles (3 hours)
-      - find out and implement the ability to thumbs up and down articles (3 hours)
+      - figure out and implement highlight function for articles (3 hours)
+      - figure out and implement the ability to thumbs up and down articles (3 hours)
 
 #### Week 3
    - MONDAY (MISCE)
