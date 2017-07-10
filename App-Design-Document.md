@@ -180,7 +180,7 @@ _finishing a usable build_
           - displays all news sent in a group chat with news title, date, source, and tags
 
    - WEDNESDAY
-      - File Organization Screen + search function (6 hours)
+      - Search function (6 hours)
           - displays all news that match the hashtag user searched for
 
    - THURSDAY
