@@ -148,7 +148,7 @@ _planning your app_
    - THURSDAY (GROUP FEATURES)
       - design and code Group model (2 hours)
           - vars: array of news ids
-      - create Home View Controller (which will display groups) (3 hours)
+      - create Home View Controller (which will display groups) (4 hours)
           - implement table view delegate and data source
           - cells will display group name
 
