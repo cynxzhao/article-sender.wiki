@@ -32,7 +32,8 @@ This app mainly targets people who are interested in current events or who may u
 #### Experience
 As a normal user, I want to be able to:
    - read articles
-   - send interesting articles to different groups to be organized by tags
+   - send interesting articles to different groups I create
+   - organize these articles by tags
    - save articles of personal interest
 
 [Back to top ^](#)
@@ -42,7 +43,6 @@ As a normal user, I want to be able to:
 ### Technical
 
 #### Screens
-   - Welcome Screen
    - Log In Screen
    - Home Screen (displaying groups)
    - Create Group Screen
@@ -50,7 +50,6 @@ As a normal user, I want to be able to:
    - Join Group Screen
    - Sent News Screen
    - Detailed News Screen
-   - File Organization Screen
    - Personal Archives Screen
    - All News Screen
    - Detailed All News Screen
@@ -74,7 +73,7 @@ As a normal user, I want to be able to:
 * Views:
    - Group Cell
       - display user's groups
-      - display title
+      - display title and user count
    - News Cell
       - display articles sent in chat
       - display title, time, source, and tags
@@ -83,13 +82,11 @@ As a normal user, I want to be able to:
       - display title, time, source, and summary
 
 * View Controllers:
-   - WelcomeViewController
-      - displays app name and design
    - LogInViewController
       - asks user for username, email, password, name, about me
    - HomeViewController
       - table View Controller with all groups user has joined
-      - has "Join Group" and "Add Group" function at the top
+      - has "Join Group" and "Create Group" function at the top
    - CreateGroupViewController
       - asks for group name and members list
    - SearchMembersViewController
@@ -97,18 +94,15 @@ As a normal user, I want to be able to:
    - JoinGroupViewController
       - allows user to search for existing groups and join them
    - SentNewsViewController
-      - Table View Controller with all the news sent in a group (displays news title and source)
-      - has search function at top to allows users to search for articles through hashtags
+      - Table View Controller with all the news sent in a group (displays news title, source, date, and tags)
+      - has search function at top to allows users to search for articles through tags
    - DetailedNewsViewController
-      - is shown why user clicks into a certain news article in a group
       - displays full article
       - has a save function for article to be saved to personal archives
-   - FileOrgViewController
-      - Table View Controller with all the news that have the hashtag the user searched for
    - PersonalArchiveViewController
       - Table View Controller with all the news that user has saved
    - AllNewsViewController
-      - Table View Controller with all news from all news sites
+      - Table View Controller with news from all news sites
       - displays news title, source, date, and short description
    - DetailedAllNewsViewController
       - displays full article
@@ -123,13 +117,15 @@ As a normal user, I want to be able to:
 * Other Classes:
    - UserService
       - add new users into Firebase
-      - edit user information in Firebase (such as groups joined)
+      - edit user information in Firebase (such as name)
+      - retrieve users from Firebase
    - NewsService
-      - allows news to be deleted after a certain time frame (like 20 days)
       - add news article UIDs into Firebase
+      - retrieve users from Firebase
    - GroupService
       - add new groups into Firebase
-      - edit group information in Firebase
+      - edit group information in Firebase (such as group name)
+      - retrieve groups from Firebase
 
 #### Data models
 1. User
@@ -137,7 +133,7 @@ As a normal user, I want to be able to:
 2. News
       - stores id, title, timestamp, summary, article link, and tags
 3. Group
-      - stores an array of article ids
+      - stores an array of article ids and user ids
 
 [Back to top ^](#)
 
@@ -151,7 +147,7 @@ _planning your app_
    - TUESDAY (LAYOUT)
       - create prototype (1 hours)
       - choose and download APIs (2.5 hours)
-      - create rough layout structure, view controllers, folders, etc. + finish Welcome screen (2.5 hours)
+      - create rough layout structure, view controllers, folders, etc + finish Welcome screen (2.5 hours)
 
    - WEDNESDAY (LOGIN + GROUP)
       - Firebase User setup + Log In screen (4 hours)
@@ -161,10 +157,10 @@ _planning your app_
 
    - THURSDAY (GROUP FEATURES)
       - design and code Group model (2 hours)
-          - vars: array of news ids
+          - vars: array of news ids and user ids
       - create Home View Controller (which will display groups) (4 hours)
           - implement table view delegate and data source
-          - cells will display group name
+          - cells will display group name and user count
 
    - FRIDAY (COMMUNICATION)
       - make Create Group Screen + Search Members Screen (3 hours)
@@ -176,12 +172,12 @@ _planning your app_
 #### Week 2
 _finishing a usable build_
    - MONDAY
-      - work on Sent News Screen (6 hours) 
-          - displays all news sent in a group chat with news title, date, source, and tags
-
-   - TUESDAY
       - work on News model (6 hours)
           - vars: news title, timestamp, source, id, summary, and tags
+
+   - TUESDAY
+      - work on Sent News Screen (6 hours) 
+          - displays all news sent in a group chat with news title, date, source, and tags
 
    - WEDNESDAY
       - File Organization Screen + search function (6 hours)
@@ -209,15 +205,18 @@ _finishing a usable build_
           - allows user to edit username, email, password, name, and about me
 
    - WEDNESDAY
-      - create the ability to save articles (3 hours)
+      - create the ability to save articles (2 hours)
           - to be implemented in Detailed News Screen
-
-   - THURSDAY
-      - Personal Archives Screen and View Controller (6 hours)
+      - start Personal Archives Screen and View Controller (4 hours)
           - displays all the articles that a user has saved
 
+   - THURSDAY
+      - finish Personal Archives Screen and View Controller (2 hours)
+          - displays all the articles that a user has saved
+      - work on anything unfinished (3 hours)
+
    - FRIDAY
-      - work on anything unfinished (6 hours)
+      - work on anything unfinished (5 hours)
 
 #### Week 4
    - MONDAY
@@ -237,8 +236,8 @@ _finishing a usable build_
       - create Apple developer account (2 hours)
 
    - FRIDAY (APP DESCRIPTION)
-      - finish app Icon (3 hours)
-      - finish app Description and Key Words (3 hours)
+      - finish app icon (3 hours)
+      - finish app description and key words (3 hours)
 
 #### Week 5
    - MONDAY (WILL NOT BE HERE)
