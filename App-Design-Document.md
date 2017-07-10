@@ -20,13 +20,20 @@
 ### App Design
 
 #### Objective
-This app allows groups of people to send news articles to each other in a fast and efficient manner, as well as highlight and save select articles into specific tags for organizational purposes. 
+This app allows users to:
+   - create groups
+   - send news articles to each other in a fast and efficient manner
+   - organize articles by tags
+   - save articles of interest
 
 #### Audience
-This app mainly targets people who are interested in current events or who may use news articles in activities such as extemporaneous speaking or debate. It is suitable for most age groups ranging from teens to adults.
+This app mainly targets people who are interested in current events or who may use news articles in activities such as extemporaneous speaking or debate. It is suitable for most age groups ranging from 15-30.
 
 #### Experience
-As a normal user, I want to be able to read articles and send interesting ones to my friends to be bookmarked and organized for later use. As a power user, I want to be able to read news articles in the morning and send them to all my 50 friends as they wake up, allowing them to know my thoughts on politics for the day. Similar apps would be a combination of communication apps and news source apps (like Guardian, CNN, etc.)
+As a normal user, I want to be able to:
+   - read articles
+   - send interesting articles to different groups to be organized by tags
+   - save articles of personal interest
 
 [Back to top ^](#)
 
@@ -35,16 +42,14 @@ As a normal user, I want to be able to read articles and send interesting ones t
 ### Technical
 
 #### Screens
-Welcome/How to Screen, Log In Screen, Personal Information Screen, Home Screen (displaying groups), Create Group Screen, Communication/Article Sending Screen, Tag Organization Screen, File Organization Screen, Personal Archives Screen
+Welcome Screen, Log In Screen, Home Screen (displaying groups), Create Group Screen, Search Members Screen, Join Group Screen, Sent News Screen, Detailed News Screen, File Organization Screen, Personal Archives Screen, All News Screen, Detailed All News Screen, Send News Screen, Personal Info Screen, Edit Personal Info Screen
 
 #### External services
 1. Firebase (for users)
 2. Connection to news sites (Guardian, BBC, etc.)
    - https://rapidapi.com/package/Guardian
    - https://rapidapi.com/user/api2ninja/package/API2.NINJA%20-%20News%20Aggregator%20and%20Weather%20Data
-
-3. Ability to highlight
-4. Maybe these?
+3. Maybe these?
    - https://rapidapi.com/user/twinword/package/Topic%20Tagging
    - https://rapidapi.com/user/drano/package/newsinapp.io
    - https://rapidapi.com/package/Stream
@@ -53,18 +58,72 @@ Welcome/How to Screen, Log In Screen, Personal Information Screen, Home Screen (
 #### Views, View Controllers, and other Classes
 
 * Views:
-Group Cell (display groups the user is currently in), File Cell (display articles saved)
+   - Group Cell
+      - display user's groups
+      - display title
+   - News Cell
+      - display articles sent in chat
+      - display title, time, source, and tags
+   - All News Cell
+      - display all articles
+      - display title, time, source, and summary
 
 * View Controllers:
-WelcomeViewController, LogInViewController, PersonalInfoViewController, HomeViewController CreateGroupViewController, CommunicationViewController, TagOrgViewController, FileOrgViewController, PersonalViewController
+   - WelcomeViewController
+      - displays app name and design
+   - LogInViewController
+      - asks user for username, email, password, name, about me
+   - HomeViewController
+      - table View Controller with all groups user has joined
+      - has "Join Group" and "Add Group" function at the top
+   - CreateGroupViewController
+      - asks for group name and members list
+   - SearchMembersViewController
+      - allows user to search for other users and add them into new group
+   - JoinGroupViewController
+      - allows user to search for existing groups and join them
+   - SentNewsViewController
+      - Table View Controller with all the news sent in a group (displays news title and source)
+      - has search function at top to allows users to search for articles through hashtags
+   - DetailedNewsViewController
+      - is shown why user clicks into a certain news article in a group
+      - displays full article
+      - has a save function for article to be saved to personal archives
+   - FileOrgViewController
+      - Table View Controller with all the news that have the hashtag the user searched for
+   - PersonalArchiveViewController
+      - Table View Controller with all the news that user has saved
+   - AllNewsViewController
+      - Table View Controller with all news from all news sites
+      - displays news title, source, date, and short description
+   - DetailedAllNewsViewController
+      - displays full article
+   - SendNewsViewController
+      - allows user to send articles in specified chat
+      - allows user to add tags
+   - PersonalInfoViewController
+      - displays user's username, name, and about me
+   - EditPersonalInfoViewController
+      - allows user to edit username, password, email, name, and about me
 
 * Other Classes:
-UserService, FileService, GroupService
+   - UserService
+      - add new users into Firebase
+      - edit user information in Firebase (such as groups joined)
+   - NewsService
+      - allows news to be deleted after a certain time frame (like 20 days)
+      - add news article UIDs into Firebase
+   - GroupService
+      - add new groups into Firebase
+      - edit group information in Firebase
 
 #### Data models
-1. User: stores user's groups, username, uid
-2. File: stores tags (like hashtags) and reference to article
-3. Group: stores an array of articles and users
+1. User
+      - stores user's groups, uid, username, name, password, and about me
+2. News
+      - stores id, title, timestamp, summary, article link, and tags
+3. Group
+      - stores an array of article ids
 
 [Back to top ^](#)
 
@@ -76,75 +135,92 @@ UserService, FileService, GroupService
 #### Week 1
 _planning your app_
    - TUESDAY (LAYOUT)
-      - create prototype (2 hours)
-      - choose and download APIs (1.5 hours)
-      - create rough layout structure, label storyboards, view controllers, folders, etc. (3 hours)
+      - create prototype (1 hours)
+      - choose and download APIs (2.5 hours)
+      - create rough layout structure, view controllers, folders, etc. + finish Welcome screen (2.5 hours)
 
    - WEDNESDAY (LOGIN + GROUP)
-      - Firebase User setup (4 hours)
-      - design and code Group model (2 hours)
+      - Firebase User setup + Log In screen (4 hours)
+          - user root node with child nodes: username, name, uid, password, email, about me, groups_joined
+      - create User model (2 hours)
+          - vars: username, name, uid, password, email, about me, groups joined
 
    - THURSDAY (GROUP FEATURES)
-      - create Home View Controller (which will display groups (3 hours)
-      - design and code "Create New Group" and "Join New Group" for users (2 hours)
+      - design and code Group model (2 hours)
+          - vars: array of news ids
+      - create Home View Controller (which will display groups) (3 hours)
+          - implement table view delegate and data source
+          - cells will display group name
 
    - FRIDAY (COMMUNICATION)
-      - work on Communication Screen (6 hours)
+      - make Create Group Screen + Search Members Screen (3 hours)
+          - asks for group name and members list (redirects to Search Members screen)
+          - searches through Firebase to find users based on username, adds to member list
+      - make Join Group Screen (3 hours)
+          - searches through Firebase to find groups based on group name
 
 #### Week 2
 _finishing a usable build_
-   - MONDAY (FILE ORGANIZATION)
-      - create File model (3 hour)
-      - finish designing organizational structure for group file organization to be used for File Organization Screen (2 hours)
+   - MONDAY
+      - work on Sent News Screen (6 hours) 
+          - displays all news sent in a group chat with news title, date, source, and tags
 
-   - TUESDAY (TAG ORGANIZATION)
-      - figure out how to tag articles + finish Tag Organization Screen (6 hours)
+   - TUESDAY
+      - work on News model (6 hours)
+          - vars: news title, timestamp, source, id, summary, and tags
 
-   - WEDNESDAY (FILE ORGANIZATION)
-      - File Organization Screen (6 hours)
+   - WEDNESDAY
+      - File Organization Screen + search function (6 hours)
+          - displays all news that match the hashtag user searched for
 
-   - THURSDAY (COMMUNICATION + FILE)
-      - add communication abilities in group chat if not done yet (4 hours)
-      - finish up File Organization Screen (1.5 hours)
+   - THURSDAY
+      - work on All News Screen (6 hours)
+          - use news APIs to connect to news sites
+          - implement Table View delegate and data source
+          - cells will display: title, time, source, and summary
 
-   - FRIDAY (ARTICLE FEATURES)
-      - figure out and implement highlight function for articles (3 hours)
-      - figure out and implement the ability to thumbs up and down articles (3 hours)
+   - FRIDAY
+      - work on Detailed News Screen and Detailed All News Screen (6 hours)
+          - displays full article with save functionality
 
 #### Week 3
-   - MONDAY (MISCE)
-      - finish up anything left unfinished and any problems (probably will be a lot - 6 hours)
+   - MONDAY
+      - work on Send News screen (6 hours)
+          - allows user to send news into specified groups and add tags
 
-   - TUESDAY (USER)
-      - create User model (3 hours)
-      - start on the design and code for Personal Information View Controller and Screen (3 hours)
+   - TUESDAY
+      - work on Personal Information View Controller and Screen (3 hours)
+          - displays username, name, and about me
+      - work on Edit Personal Information View Controller and Screen (3 hours)
+          - allows user to edit username, email, password, name, and about me
 
-   - WEDNESDAY (PERSONAL INFO + SAVE FUNCTION)
-      - finish Personal Information View Controller and Screen (3 hours)
+   - WEDNESDAY
       - create the ability to save articles (3 hours)
+          - to be implemented in Detailed News Screen
 
-   - THURSDAY (PERSONAL ARCHIVES)
+   - THURSDAY
       - Personal Archives Screen and View Controller (6 hours)
+          - displays all the articles that a user has saved
 
-   - FRIDAY (SEARCH)
-      - implement Search Function in Home, File Org, and Personal Archives (6 hours)
+   - FRIDAY
+      - work on anything unfinished (6 hours)
 
 #### Week 4
-   - MONDAY (SUMMARY)
-      - re-scope project (which features are realistic?) (3 hours)
-      - start adding summary functionality to files (3 hours)
+   - MONDAY
+      - add highlight functionality to articles (3 hours)
+      - find out and implement how to remove data from Firebase after 20-30 days (3 hours)
 
-   - TUESDAY (SUMMARY + USER FEATURES)
-      - finish adding summary function to files (2 hours)
-      - add more features to user profile? (4 hours)
+   - TUESDAY
+      - add like functionality to articles (3 hours)
+      - work on anything unfinished (3 hours)
 
-   - WEDNESDAY (AESTHETICS)
+   - WEDNESDAY
       - make everything look prettier (design-wise) (6 hours)
 
    - THURSDAY (APP DEVELOPER + GUIDELINES)
       - review App Store guidelines (2 hours)
-      - check if app follows guidelines (1 hour)
-      - create Apple developer account (3 hours)
+      - check if app follows guidelines (2 hours)
+      - create Apple developer account (2 hours)
 
    - FRIDAY (APP DESCRIPTION)
       - finish app Icon (3 hours)
