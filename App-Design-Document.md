@@ -52,13 +52,13 @@ Welcome/How to Screen, Log In Screen, Personal Information Screen, Home Screen (
 
 #### Views, View Controllers, and other Classes
 
-* Views
+* Views:
 Group Cell (display groups the user is currently in), File Cell (display articles saved)
 
-* View Controllers
+* View Controllers:
 WelcomeViewController, LogInViewController, PersonalInfoViewController, HomeViewController CreateGroupViewController, CommunicationViewController, TagOrgViewController, FileOrgViewController, PersonalViewController
 
-* Other Classes
+* Other Classes:
 UserService, FileService, GroupService
 
 #### Data models
