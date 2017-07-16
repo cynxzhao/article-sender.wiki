@@ -165,21 +165,24 @@ _planning your app_
       - make Create Group Screen + Search Members Screen (3 hours)
           - asks for group name and members list (redirects to Search Members screen)
           - searches through Firebase to find users based on username, adds to member list
-      - make Join Group Screen (3 hours)
-          - searches through Firebase to find groups based on group name
+      - make Members Screen + Search All Members Screen (3 hours)
+          - searches through Firebase to find members to add to your group
 
 #### Week 2
 _finishing a usable build_
    - MONDAY
-      - work on News model (6 hours)
+      - finish the Members Screen + add search/add function to Search All Members Screen (3 hours)
+      - work on News model (3 hours)
           - vars: news title, timestamp, source, id, summary, and tags
 
    - TUESDAY
-      - work on Sent News Screen (6 hours) 
+      - finish News model (3 hours)
+      - work on Sent News Screen (3 hours) 
           - displays all news sent in a group chat with news title, date, source, and tags
 
    - WEDNESDAY
-      - Search function (6 hours)
+      - finish Sent News Screen (3 hours)
+      - Search function (3 hours)
           - displays all news that match the hashtag user searched for
 
    - THURSDAY
