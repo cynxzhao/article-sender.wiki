@@ -177,34 +177,31 @@ _finishing a usable build_
 
    - TUESDAY
       - finish News model (3 hours)
-      - work on Sent News Screen (3 hours) 
-          - displays all news sent in a group chat with news title, date, source, and tags
+      - work on Profile page (3 hours)
 
    - WEDNESDAY
-      - finish Sent News Screen (3 hours)
+      - finish Profile page (3 hours)
+      - work on Sent News Screen (3 hours)
+
+   - THURSDAY
+      - Finish Sent News Screen (3 hours)
       - Search function (3 hours)
           - displays all news that match the hashtag user searched for
 
-   - THURSDAY
+   - FRIDAY
       - work on All News Screen (6 hours)
           - use news APIs to connect to news sites
           - implement Table View delegate and data source
           - cells will display: title, time, source, and summary
 
-   - FRIDAY
+#### Week 3
+   - MONDAY
       - work on Detailed News Screen and Detailed All News Screen (6 hours)
           - displays full article with save functionality
 
-#### Week 3
-   - MONDAY
+   - TUESDAY
       - work on Send News screen (6 hours)
           - allows user to send news into specified groups and add tags
-
-   - TUESDAY
-      - work on Personal Information View Controller and Screen (3 hours)
-          - displays username, name, and about me
-      - work on Edit Personal Information View Controller and Screen (3 hours)
-          - allows user to edit username, email, password, name, and about me
 
    - WEDNESDAY
       - create the ability to save articles (2 hours)
@@ -219,6 +216,7 @@ _finishing a usable build_
 
    - FRIDAY
       - work on anything unfinished (5 hours)
+          - figure out username in group thing (when you change a username, it should change in the group too)
 
 #### Week 4
    - MONDAY
