@@ -181,27 +181,32 @@ _finishing a usable build_
 
    - WEDNESDAY
       - finish Profile page (3 hours)
-      - work on Sent News Screen (3 hours)
-
-   - THURSDAY
-      - Finish Sent News Screen (3 hours)
-      - Search function (3 hours)
-          - displays all news that match the hashtag user searched for
-
-   - FRIDAY
-      - work on All News Screen (6 hours)
+      - work on All News Screen (3 hours)
           - use news APIs to connect to news sites
           - implement Table View delegate and data source
           - cells will display: title, time, source, and summary
 
+   - THURSDAY
+      - finish All News Screen (3 hours)
+          - use news APIs to connect to news sites
+          - implement Table View delegate and data source
+          - cells will display: title, time, source, and summary
+      - work on Send News screen (3 hours)
+          - allows user to send news into specified groups and add tags
+
+   - FRIDAY
+      - finish Send News screen (3 hours)
+          - allows user to send news into specified groups and add tags
+      - Work on Sent News Screen (3 hours)
+
 #### Week 3
    - MONDAY
-      - work on Detailed News Screen and Detailed All News Screen (6 hours)
-          - displays full article with save functionality
+      - Finish Sent News Screen (3 hours)
+      - Search function (3 hours)
+          - displays all news that match the hashtag user searched for
 
    - TUESDAY
-      - work on Send News screen (6 hours)
-          - allows user to send news into specified groups and add tags
+      - work on errors and problems discovered
 
    - WEDNESDAY
       - create the ability to save articles (2 hours)
